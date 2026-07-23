@@ -612,7 +612,7 @@ body {
     margin-bottom: 15px !important;
 }
 
-/* Yan yana tam 4 eşit parçaya bölen modern grid altyapısı */
+/* Yan yana tam 3 eşit parçaya bölen modern grid altyapısı */
 .form-sosyal-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -624,7 +624,7 @@ body {
 /* Üç butonun da ortak ana tasarımı (Başlangıçta hepsi stabil ve aynı durur) */
 .form-sosyal-link, 
 .form-sosyal-link2, 
-.form-sosyal-link3, 
+.form-sosyal-link3,
 .form-sosyal-link4 {
     display: flex;
     align-items: center;
@@ -935,16 +935,16 @@ body {
 
 /* ==========================================
    MOBİL NAV - LOGO ÜSTTE, MENÜ ALT SATIRLARA SARAR
-   (Header akışa dahil olur, banner'ın üstüne binmez)
+   (Masaüstündeki gibi şeffaf, fotoğrafın üzerinde yüzer;
+   çakışmayı önlemek için banner'lara ayrıca üst boşluk veriliyor)
    ========================================== */
 @media (max-width: 768px) {
     .main-header {
-        position: static; /* Artık banner'ın üstünde değil, kendi alanını kaplıyor */
+        /* position: absolute (temel kuraldan miras kalıyor) + şeffaf zemin masaüstüyle aynı */
         flex-direction: column;
         align-items: center;
         gap: 12px;
         padding: 18px 5% 16px 5%;
-        background-color: #0f0f0f; /* Opak zemin: görsellerle karışmasın */
     }
     .logo-container {
         flex-direction: column;
@@ -967,6 +967,12 @@ body {
     }
     .main-header nav ul li a {
         font-size: 0.95rem;
+    }
+    .banner {
+        align-items: flex-start; /* Artık tam ortalamıyoruz, header'ın altından başlıyor */
+        padding-top: 230px; /* Şeffaf header'ın kapladığı yüksekliğe eşit güvenli boşluk */
+        height: auto;
+        min-height: 100vh;
     }
     .banner-content h2 {
         font-size: 2rem;
@@ -1139,11 +1145,11 @@ body {
 
 @media (max-width: 576px) {
     .referans-grid {
-        grid-template-columns: repeat(1, 1fr); /* Mobilde tam genişlikte tekli büyük kutular */
-        gap: 20px;
+        grid-template-columns: repeat(2, 1fr); /* Mobilde de yan yana 2 kutu, tek dev kutu değil */
+        gap: 14px;
     }
     .referans-kutu {
-        padding: 30px;
+        padding: 18px;
     }
 }
 /* ==========================================================================

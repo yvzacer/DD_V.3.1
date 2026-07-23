@@ -233,23 +233,51 @@ section.urunler .product-container::-webkit-scrollbar-thumb {
     section.urunler .product {
         flex: 0 0 260px;
         width: 260px;
-        height: 360px; /* Mobilde kartları orantılı daralttık */
+        height: 340px; /* Görsel tekrar kartın tamamını kaplıyor */
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end; /* Yazıları her zaman tabana yaslar, metin uzasa da çakışma olmaz */
     }
-    /* Mobilde dokunmatik ekranlar için yazılar ve karartma sabit açık kalır */
-    section.urunler .product h3 {
-        transform: translateY(0);
-        bottom: 70px;
-        font-size: 1.1rem;
+    /* Görsel tekrar kartın tamamını dolduruyor (arka planda) */
+    section.urunler .product img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: 1;
+    }
+    /* Karartma artık düz siyah blok değil, şeffaf-koyu geçişli yumuşak bir gradyan; her zaman açık */
+    section.urunler .product::after {
+        display: block;
         opacity: 1;
+        z-index: 2;
+        background: linear-gradient(to bottom, transparent 30%, rgba(0, 0, 0, 0.55) 65%, rgba(0, 0, 0, 0.88) 100%);
+    }
+    /* Yazılar artık normal flex akışında: img absolute olduğu için flex'te sadece h3+p kalıyor,
+       justify-content:flex-end ile ikisi birlikte tabana oturuyor, metin ne kadar uzarsa büyüsün, asla çakışmaz */
+    section.urunler .product h3,
+    section.urunler .product p {
+        position: relative;
+        bottom: auto; /* Masaüstünden miras kalan bottom:80px/20px'i sıfırla — asıl boşluk sorunu buydu */
+        transform: none;
+        opacity: 1;
+        width: auto;
+        box-sizing: border-box;
+        padding: 0 16px;
+        z-index: 3;
+    }
+    section.urunler .product h3 {
+        margin: 0 0 6px 0;
+        font-size: 1.05rem;
+        color: #ffffff;
     }
     section.urunler .product p {
-        transform: translateY(0);
-        bottom: 15px;
+        margin: 0 0 16px 0;
         font-size: 0.85rem;
-        opacity: 1;
-    }
-    section.urunler .product::after {
-        opacity: 1;
+        line-height: 1.4;
+        color: #eeeeee;
     }
     section.urunler .product-container::-webkit-scrollbar-track {
         margin: 0 20%;
@@ -513,8 +541,10 @@ a.haber-kart:hover .haber-link-text {
    ========================================== */
 @media (max-width: 768px) {
     .enerjisa-hero-banner {
-        height: 65vh; /* Mobilde dikey alanı biraz daraltarak ekranı korur */
-        min-height: 420px;
+        height: auto;
+        min-height: 620px; /* Header + yazı için yeterli dikey alan */
+        align-items: flex-start; /* Artık dikeyde ortalamıyoruz, header'ın altından başlıyor */
+        padding-top: 230px; /* Şeffaf header'ın kapladığı yüksekliğe eşit güvenli boşluk */
     }
     .enerjisa-hero-banner h2 {
         font-size: 2.2rem;
