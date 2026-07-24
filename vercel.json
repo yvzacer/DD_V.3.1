@@ -1,0 +1,12 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/çatı-işleri", "destination": "/cati-isleri", "permanent": true },
+    { "source": "/çatı-işleri.html", "destination": "/cati-isleri", "permanent": true },
+    { "source": "/demir-işleri", "destination": "/demir-isleri", "permanent": true },
+    { "source": "/demir-işleri.html", "destination": "/demir-isleri", "permanent": true },
+    { "source": "/bilim-parkı", "destination": "/bilim-parki", "permanent": true },
+    { "source": "/bilim-parkı.html", "destination": "/bilim-parki", "permanent": true }
+  ]
+}
