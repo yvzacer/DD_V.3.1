@@ -1,7 +1,0 @@
-{
-  "redirects": [
-    { "source": "/çatı-işleri.html", "destination": "/cati-isleri.html", "permanent": true },
-    { "source": "/demir-işleri.html", "destination": "/demir-isleri.html", "permanent": true },
-    { "source": "/bilim-parkı.html", "destination": "/bilim-parki.html", "permanent": true }
-  ]
-}
