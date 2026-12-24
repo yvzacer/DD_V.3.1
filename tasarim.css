@@ -221,3 +221,17 @@ section.urunler .product p{margin:0 0 20px;color:#ececec;line-height:1.45}
 /* Geniş ekranda fotoğraf, başlık ile sayacın arasındaki boşluğa kadar uzanır */
 @media (min-width:901px){.park-galeri-bolumu.vitrin{--h:clamp(360px,calc(100svh - 122px),920px);padding:24px 0 26px}.vitrin .galeri-baslik-alani{position:absolute;z-index:5;top:32px;left:0;right:0;margin:0;pointer-events:none}.vitrin-oynat{pointer-events:auto}}
 @media (max-width:480px){.vitrin .slayt-ok.geri{left:8px}.vitrin .slayt-ok.ileri{right:8px}}
+
+/* Tam ekran fotoğraf görüntüleyici */
+section.urunler .product{cursor:zoom-in}.vitrin .galeri-item[aria-hidden="false"]{cursor:zoom-in}.vitrin .tutuldu .galeri-item[aria-hidden="false"]{cursor:inherit}
+.buyut{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:none;overflow:hidden;touch-action:none}
+.buyut::backdrop{background:none}
+.buyut-perde{position:absolute;inset:0;background:rgba(12,12,12,.8)}
+.buyut-serit{position:relative;display:flex;width:100%;height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior:contain;touch-action:pan-x pinch-zoom;cursor:grab;outline:0!important}
+.buyut-serit::-webkit-scrollbar{display:none}.buyut-serit.tutuldu{scroll-snap-type:none;cursor:grabbing}
+.buyut-kare{flex:0 0 100%;height:100%;box-sizing:border-box;padding:36px 104px;display:grid;place-items:center;scroll-snap-align:center;scroll-snap-stop:always;overflow:hidden}
+.buyut-kare img{display:block;max-width:100%;max-height:100%;border-radius:10px;box-shadow:0 18px 60px rgba(0,0,0,.55);background:center/100% 100% no-repeat;user-select:none;-webkit-user-select:none}
+.buyut button{position:absolute;z-index:2;width:56px;height:56px;padding:0;border:0;border-radius:50%;background:#fff;color:#1a1a1a;display:grid;place-items:center;cursor:pointer;transition:background .2s}
+.buyut button:hover{background:var(--turuncu)}.buyut button[hidden]{display:none}.buyut button svg{width:24px;height:24px}
+.buyut .geri{left:24px;top:calc(50% - 28px)}.buyut .ileri{right:24px;top:calc(50% - 28px)}.buyut .kapat{right:24px;top:24px}
+@media (max-width:768px){.buyut-kare{padding:0 14px}.buyut button{width:48px;height:48px}.buyut .kapat{right:12px;top:12px}.buyut .geri,.buyut .ileri{top:auto;bottom:calc(16px + env(safe-area-inset-bottom))}.buyut .geri{left:12px}.buyut .ileri{right:12px}}
