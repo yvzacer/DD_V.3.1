@@ -13,30 +13,31 @@
         window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
     </script>
     <script defer src="/_vercel/insights/script.js"></script>
+    <link rel="stylesheet" href="tasarim.css">
 </head>
 <body>
     <header class="main-header">
-        <div class="logo-container">
+        <a class="logo-container" href="/" aria-label="Dokuz Dizayn ana sayfa">
             <img src="ChatGPT Image 28 Haz 2026 15_48_10.webp" alt="Dokuz Dizayn Logo" class="logo" height="100" width="100">
             <h1>Dokuz Dizayn</h1>
-        </div>
-        <nav>
+        </a>
+        <button class="menu-dugme" type="button" aria-label="Menü" aria-expanded="false" aria-controls="ana-menu"><span></span><span></span><span></span></button>
+        <nav id="ana-menu" aria-label="Ana menü">
             <ul>
                 <li><a href="#anasayfa">Anasayfa</a></li>
                 <li><a href="/#hakkimizda">Hakkımızda</a></li>
                 <li><a href="/#hizmetlerimiz">Hizmetlerimiz</a></li>
                 <li><a href="/#anasayfa-prestij-vitrin">Prestij Projelerimiz</a></li>
                 <li><a href="/#referanslar">Referanslar</a></li>
-                <li><a href="/#iletisim">İletişim</a></li>
+                <li class="menu-iletisim"><a href="/#iletisim">İletişim</a></li>
             </ul>
         </nav>
     </header>
 
     <section class="banner" id="anasayfa">
         <div class="banner-content">
-            <h2>Dokuz Dizayn - Demir Doğrama & Dekorasyon</h2>
-            <h5>Özel demir işleri,endüstriyel mobilya üretimleri ve ihtiyacınız olan tüm pratik çözümler...</h5>
-            <a href="#hizmetlerimiz" class="cta-button">Ürünlerimizi İnceleyin</a>
+            <h2>Aydın'da demir doğrama, çelik çatı ve özel tasarım mobilya</h2>
+            <h5>Ölçünüze göre tasarlıyor, atölyemizde usta işçiliğiyle üretiyoruz.</h5><div class="eylemler"><a class="dugme ana" href="https://wa.me/905445185184?text=Merhaba%2C%20teklif%20almak%20istiyorum." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>WhatsApp'tan teklif al</a><a class="dugme ikinci" href="#hizmetlerimiz">Hizmetlerimizi inceleyin</a></div>
         </div>
     </section>
 
@@ -117,7 +118,58 @@
         </div>
     </section>
 
-   <section id="anasayfa-prestij-vitrin" class="anasayfa-prestij-vitrin">
+       <section class="surec" id="surec">
+        <div class="surec-bas"><h2>Nasıl çalışıyoruz?</h2><p>Kaydırın, bir masanın eskizden odaya nasıl ulaştığını izleyin.</p></div>
+        <div class="surec-govde">
+            <div class="sahne" aria-hidden="true">
+                <svg viewBox="0 0 720 580">
+                    <defs>
+                        <pattern id="kareli" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#fff" stroke-opacity=".07"/></pattern>
+                        <linearGradient id="ahsap" x1="0" x2="1" y1="0" y2=".5"><stop stop-color="#b87a3f"/><stop offset=".5" stop-color="#d19a5c"/><stop offset="1" stop-color="#b27238"/></linearGradient>
+                        <radialGradient id="kor"><stop stop-color="#fff3d6"/><stop offset=".25" stop-color="#ffb347" stop-opacity=".9"/><stop offset="1" stop-color="#ff7a00" stop-opacity="0"/></radialGradient>
+                        <radialGradient id="isik" cx=".5" cy="0" r="1"><stop stop-color="#ffe9bf" stop-opacity=".75"/><stop offset="1" stop-color="#ffe9bf" stop-opacity="0"/></radialGradient>
+                        <clipPath id="tabla-ac"><rect class="tabla-perde" x="80" y="150" width="570" height="150"/></clipPath>
+                    </defs>
+                    <rect class="kat-kagit" x="-900" y="-900" width="2520" height="2400" fill="url(#kareli)"/>
+                    <g class="kat-oda">
+                        <rect x="-900" y="-900" width="2520" height="1290" fill="#d8cdbd"/>
+                        <rect x="-900" y="390" width="2520" height="1200" fill="#9b7b5c"/>
+                        <rect x="-900" y="380" width="2520" height="12" fill="#efe8dc"/>
+                        <path d="M-900 440H1620M-900 505H1620M-900 590H1620" stroke="#846648" stroke-width="2"/>
+                        <rect x="92" y="34" width="112" height="134" fill="#f6f1e8" stroke="#2b2e31" stroke-width="6"/><path d="M112 140l28-42 20 24 14-18 14 36z" fill="#c47a35"/><circle cx="172" cy="74" r="10" fill="#2b2e31"/>
+                        <path d="M380-900V24" stroke="#26292c" stroke-width="4"/><path d="M322 72c0-32 26-50 58-50s58 18 58 50z" fill="#26292c"/><path d="M330 72h100l130 130H200z" fill="url(#isik)"/>
+                        <ellipse cx="360" cy="462" rx="300" ry="34" fill="#3b2a1b" opacity=".32"/>
+                    </g>
+                    <g class="kat-celik" fill="none" stroke-linejoin="round">
+                        <g stroke="#23272b" stroke-width="13"><path pathLength="1" d="M238 285V396"/><path pathLength="1" d="M604 226V396"/><path pathLength="1" d="M176 430H541"/></g>
+                        <g stroke="#3d444a" stroke-width="15"><path pathLength="1" d="M116 284V466L238 396"/><path pathLength="1" d="M478 284V466L604 396"/></g>
+                        <g stroke="#6d767e" stroke-width="2.5"><path pathLength="1" d="M111 286V464"/><path pathLength="1" d="M473 286V464"/></g>
+                    </g>
+                    <g class="kat-tabla" clip-path="url(#tabla-ac)">
+                        <path d="M90 262L220 190H630L500 262z" fill="url(#ahsap)"/><path d="M90 262H500V284H90z" fill="#8f5a2b"/><path d="M500 262L630 190V212L500 284z" fill="#6f431e"/>
+                        <g fill="none" stroke="#8a5628" stroke-width="2" stroke-opacity=".55"><path d="M122 244H532M154 226H564M188 208H598"/><path d="M160 253c60-6 120 5 190-1s80 2 120-2M230 235c70-5 130 6 210 0M260 217c90 6 170-6 270 0M300 199c60 4 160-4 260 1"/></g>
+                        <path d="M90 262H500L630 190" fill="none" stroke="#e8bd85" stroke-width="2"/>
+                    </g>
+                    <g class="kat-esya"><path d="M392 214c-4-30-8-36-4-50h34c4 14 0 20-4 50z" fill="#23272b"/><path d="M405 164c-4-38-26-50-34-66M405 164c0-44 6-62 4-84M406 164c6-34 26-44 36-58" fill="none" stroke="#50663c" stroke-width="4" stroke-linecap="round"/><g fill="#6d8650"><ellipse cx="368" cy="94" rx="9" ry="17" transform="rotate(-32 368 94)"/><ellipse cx="409" cy="74" rx="9" ry="18"/><ellipse cx="446" cy="100" rx="9" ry="17" transform="rotate(38 446 100)"/><ellipse cx="386" cy="124" rx="7" ry="14" transform="rotate(-48 386 124)"/><ellipse cx="428" cy="126" rx="7" ry="14" transform="rotate(48 428 126)"/></g><path d="M236 240l70-2 22-14-68 1z" fill="#f4efe6"/><path d="M236 240v7l70-2v-7zM306 238v7l22-14v-7z" fill="#c9562b"/></g>
+                    <g class="kat-eskiz" fill="none" stroke-linejoin="round">
+                        <g class="cizgi"><path pathLength="1" d="M90 262L220 190H630L500 262z"/><path pathLength="1" d="M90 262V284H500V262M500 284L630 212V190"/><path pathLength="1" d="M109 284V470H123V284M471 284V470H485V284"/><path pathLength="1" d="M232 284V400H244V284M598 230V400H610V223"/><path pathLength="1" d="M123 470L240 402M123 456L232 393M485 470L606 402M485 456L598 393M184 424H541M176 436H530"/></g>
+                        <g class="cizgi golge"><path pathLength="1" d="M84 264L222 187H636L496 265z"/><path pathLength="1" d="M107 280V474M487 281V473M612 220V404"/></g>
+                    </g>
+                    <g class="kat-olcu"><g fill="none" stroke="#ff9f43" stroke-width="2.5"><path d="M90 508H500M90 496V520M500 496V520"/><path d="M56 262V470M44 262H68M44 470H68"/><path d="M528 504L652 434M522 494L534 514M646 424L658 444"/></g><g class="yazi"><text x="295" y="545" text-anchor="middle">180 cm</text><text x="40" y="366" text-anchor="middle" transform="rotate(-90 40 366)">75 cm</text><text x="604" y="502">90 cm</text></g></g>
+                    <g class="kat-malzeme"><g fill="none" stroke="#ff9f43" stroke-width="2.5"><path d="M300 224L250 118H96"/><path d="M604 320L640 118"/></g><circle cx="300" cy="224" r="7" fill="#ff9f43"/><circle cx="604" cy="320" r="7" fill="#ff9f43"/><g class="yazi"><text x="96" y="104">Masif ahşap</text><text x="652" y="104" text-anchor="end">Çelik profil</text></g></g>
+                    <g class="kat-kaynak"><g transform="translate(478 462)"><circle r="92" fill="url(#kor)"/><g class="kivilcim" stroke="#ffc56b" stroke-width="3.5" stroke-linecap="round"><path d="M10-8L52-44"/><path d="M4-14L18-78"/><path d="M-8-12L-46-62"/><path d="M14 0L84-14"/><path d="M12 8L62 40"/><path d="M-12 4L-74 26"/><path d="M-14-4L-92-24"/><path d="M0 14L10 62"/></g></g><g transform="translate(116 462) scale(.6)"><circle r="92" fill="url(#kor)"/></g></g>
+                </svg>
+            </div>
+            <ol>
+                <li><div><h3>Keşif</h3><p>İhtiyacınızı dinliyor, ölçü ve fotoğrafları alıyoruz.</p></div></li>
+                <li><div><h3>Teklif</h3><p>Malzeme ve tasarımı netleştirip fiyat veriyoruz.</p></div></li>
+                <li><div><h3>Üretim</h3><p>Onayınızla atölyemizde üretime başlıyoruz.</p></div></li>
+                <li><div><h3>Montaj</h3><p>Ürünü yerine monte edip teslim ediyoruz.</p><a class="dugme ana" href="https://wa.me/905445185184?text=Merhaba%2C%20teklif%20almak%20istiyorum." target="_blank" rel="noopener">Sizinkini birlikte çizelim</a></div></li>
+            </ol>
+        </div>
+    </section>
+
+<section id="anasayfa-prestij-vitrin" class="anasayfa-prestij-vitrin">
         
         <h2 class="vitrin-ana-baslik">Prestij Projelerimiz</h2>
         
@@ -239,6 +291,10 @@
                     </div>
                     
                     <div class="form-grup">
+                        <label for="tel">Telefon <small>(isteğe bağlı)</small></label>
+                        <input type="tel" id="tel" name="telefon" autocomplete="tel" placeholder="05xx xxx xx xx">
+                    </div>
+                    <div class="form-grup">
                         <label for="mesaj">Mesajınız</label>
                         <textarea id="mesaj" name="mesaj" rows="5" placeholder="Hayalinizdeki tasarımı buraya yazın..." required></textarea>
                     </div>
@@ -267,8 +323,13 @@
                 headers: { 'Accept': 'application/json' },
                 body: new FormData(form)
             })
-            .then(res => res.json())
-            .then(() => {
+            .then(res => {
+                if (!res.ok) throw new Error('HTTP ' + res.status);
+                return res.json();
+            })
+            .then(veri => {
+                // FormSubmit hata durumunda da 200 dönebilir; asıl sonuç "success" alanındadır ("true"/"false" metni)
+                if (String(veri.success) !== 'true') throw new Error(veri.message || 'Gönderilemedi');
                 durum.textContent = 'Mesajınız gönderildi! En kısa sürede size dönüş yapacağız.';
                 durum.style.color = '#2e7d32';
                 form.reset();
@@ -322,8 +383,8 @@
                     <h4>İletişim Bilgileri</h4>
                     <div class="footer-cizgi"></div>
                     <p><strong>Adres:</strong> Orta, 237. Sk. No:8, 09010 Efeler/Aydın</p>
-                    <p><strong>Telefon:</strong> +90 544 518 51 84</p>
-                    <p><strong>E-Posta:</strong> dokuzdizayn@gmail.com</p>
+                    <p><strong>Telefon:</strong> <a href="tel:+905445185184">+90 544 518 51 84</a></p>
+                    <p><strong>E-Posta:</strong> <a href="mailto:dokuzdizayn@gmail.com">dokuzdizayn@gmail.com</a></p>
                     
                     <div class="footer-sosyal-medya">
                         
@@ -366,5 +427,7 @@
     <span class="arrow-up">↑</span>
 </div>
     
+    <a class="wa-sabit" href="https://wa.me/905445185184?text=Merhaba%2C%20teklif%20almak%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp'tan teklif al"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a>
+    <script src="tasarim.js"></script>
 </body>
 </html>
